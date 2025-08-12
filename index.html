@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo">RITOBROTA</a>
+
+            <!-- Hamburger Menu Button -->
+            <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#" class="btn">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h1>Convert Your Vision Into a Stunning Website</h1>
+                <p>We build modern, responsive, and user-friendly websites that look great on any device. Let's make your online presence unforgettable.</p>
+                <a href="#services" class="btn">Our Services</a>
+            </div>
+            <div class="hero-image">
+                <img src="./WEB DEVOLOPMENT PIC.avif" alt="Web development concept with digital interface">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="./WhatsApp Image 2025-08-12 at 20.40.31.jpeg" alt="A picture of Ritobrota" height="400px" width="200px" >
+                </div>
+                <div class="about-text">
+                    <h3>Creative Mind, Powerful Results</h3>
+                    <p>I am a passionate developer dedicated to crafting beautiful digital experiences. My process is collaborative and transparent, ensuring I deliver a final product that not only meets but exceeds your expectations. I believe in the power of good design to solve problems and elevate brands.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <h3>Web Design</h3>
+                    <p>I create visually stunning and intuitive website designs that capture your brand's essence and provide a seamless user experience.</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <h3>Responsive Development</h3>
+                    <p>My code ensures your website functions perfectly on all devices, from large desktops to small mobile phones, using the latest technologies.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <h3>SEO Optimization</h3>
+                    <p>I build websites with search engine optimization in mind, helping you rank higher and reach a wider audience organically.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Ritobrota. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Hamburger Menu -->
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.querySelector('.main-nav ul').classList.toggle('show');
+        });
+    </script>
+
+</body>
+</html>
